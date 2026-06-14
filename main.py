@@ -1,5 +1,5 @@
 import flet as ft
-import os
+
 BG = '#07101E'
 SURFACE = '#101B2D'
 TEXT = '#F8FBFF'
@@ -172,10 +172,4 @@ def main(page: ft.Page):
 
 
 if __name__ == '__main__':
-  ft.run(
-    main,
-    view=ft.AppView.WEB_BROWSER,
-    port=int(os.getenv("PORT", 8000)),
-    host="0.0.0.0",
-    assets_dir='assets'
-)
+    ft.run(main, assets_dir='assets')
